@@ -15,4 +15,4 @@ Song is independent of Playlist it can be in multiple playlists and deleting the
 i could not compile the program because i wrote all the constructors with private instead of public so that Main and other files could not access to main objects in each others' classes
 
 #usage of AI:
-asked Gemini to check my code according to the file.
+asked Gemini to check my code according to the file, though the entire code was written all by myself, none of AI was used to help me write it.
